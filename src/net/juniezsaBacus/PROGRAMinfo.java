@@ -1,4 +1,4 @@
-package net.javaguides;
+package net.juniezsaBacus;
 
 public class PROGRAMinfo {
     
